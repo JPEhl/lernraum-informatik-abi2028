@@ -1,13 +1,13 @@
 {
  "kurs": "iqabi28",
  "titel": "Informatik Q-Phase",
- "nr": 2,
- "datum": "2026-11-25",
+ "nr": 3,
+ "datum": "2026-12-08",
  "aenderungen": [
-  "Unten auf der Kursseite gibt es jetzt „Kapitel freischalten“: Wenn ein neues Kapitel dran ist, sagt dir dein Lehrer ein Kennwort. Einmal eingeben – danach ist das Kapitel da und bleibt offen, auch auf einem anderen Rechner mit deinem Stand.",
-  "Kleinere Verbesserungen am Editor, an den Übungen und bei „Ich kann …“."
+  "Die Kapitel der Q2 sind schon mit drin, aber noch zu. Wenn eins dran ist, sagt dir dein Lehrer das Kennwort – unten auf der Kursseite unter „Kapitel freischalten“.",
+  "Kleinere Verbesserungen am Editor, an den Übungen und an den Datenbank-Werkzeugen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik Q-Phase.zip",
- "sha256": "49a46e4bbaf7978c905ecdcc5897b1b750ec6ef188a26fd1ca1ed4bde0ca9b6c",
- "groesse": 14325334
+ "sha256": "1efdf02ab62d80654062e03438a67a0da7be4b8e160db59a064c1b29a50e67cd",
+ "groesse": 17261920
 }
