@@ -1,13 +1,13 @@
 {
  "kurs": "iqabi28",
  "titel": "Informatik Q-Phase",
- "nr": 3,
- "datum": "2026-12-08",
+ "nr": 4,
+ "datum": "2026-12-11",
  "aenderungen": [
-  "Die Kapitel der Q2 sind schon mit drin, aber noch zu. Wenn eins dran ist, sagt dir dein Lehrer das Kennwort – unten auf der Kursseite unter „Kapitel freischalten“.",
-  "Kleinere Verbesserungen am Editor, an den Übungen und an den Datenbank-Werkzeugen. Dein Stand und deine Programme bleiben, wie sie sind."
+  "Zwei neue Kapitel zum Weiterlernen, beide gleich offen: „Der kleinere Fall“ (Rekursion – vom Turm, der umzieht, bis zum Baum, der sich selbst zeichnet) und „Wege durchs Netz“ (Graphen – Tiefensuche, Breitensuche und kürzeste Wege bis zum Rennen der Ameisen).",
+  "Kleinere Verbesserungen an den Übungen, an der Werkstatt und an den Kapiteln der Q2, die noch zu sind. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik Q-Phase.zip",
- "sha256": "1efdf02ab62d80654062e03438a67a0da7be4b8e160db59a064c1b29a50e67cd",
- "groesse": 17261920
+ "sha256": "1b9ce4a709a10da643484af3499f28c28d26e716e6d24f6e38f9cb5c5ebcdad2",
+ "groesse": 18640566
 }
