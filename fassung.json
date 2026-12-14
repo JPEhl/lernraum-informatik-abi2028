@@ -1,16 +1,15 @@
 {
  "kurs": "iqabi28",
  "titel": "Informatik Q-Phase",
- "nr": 6,
+ "nr": 7,
  "datum": "2026-12-14",
  "aenderungen": [
-  "Ist die Leiste mit allen Themen links zu, öffnet sie jetzt auch der Knopf „Themen“ oben links neben dem Kurstitel (oder die Taste L).",
-  "„Sortieren: Verfahren und Aufwand“ ist neu gemacht: Ihr erfindet am Kartentisch selbst ein Sortierverfahren, schreibt es als Vorschrift auf und zählt, was es kostet.",
-  "„Bubblesort“ und „Sicherung: Suchen und Sortieren“ passen jetzt zum neuen Sortieren.",
-  "Wenn im Vortrag Code vorgeführt wird, steht die Erklärung jetzt als Untertitel unter dem Code und die Ausgabe rechts daneben.",
+  "„Sortieren“ ist kürzer: erfinden, die Vorschrift eines anderen Paars ausführen, die Namen der Verfahren. Aufgabe 3 und 4 gibt es dort nicht mehr.",
+  "Gezählt wird jetzt am Anfang von „Bubblesort“: Am Tisch „Zählen“ seht ihr, was die vier Verfahren bei mehr Karten kosten.",
+  "„Zwanzig gegen achtundzwanzig“ steht jetzt in „Bubblesort“ unter Mehr.",
   "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik Q-Phase.zip",
- "sha256": "ea12fa836646d77ee1ec284b30037bf88d4b1f678ab2687dde17dda857adca15",
- "groesse": 18682605
+ "sha256": "5ac337c7c65be434f439fc7fb478c6682fa1c4d7bdab7184eeaa1b3df135e8f2",
+ "groesse": 18682508
 }
