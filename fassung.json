@@ -1,14 +1,16 @@
 {
  "kurs": "iqabi28",
  "titel": "Informatik Q-Phase",
- "nr": 5,
+ "nr": 6,
  "datum": "2026-12-14",
  "aenderungen": [
-  "Neu links: eine Leiste mit allen Kapiteln und Themen. Mit einem Klick bist du im nächsten Thema, mit der Taste L klappst du sie ein und aus.",
-  "Falls du eine ältere Fassung hast: Jetzt sind auch die beiden Kapitel zum Weiterlernen da, „Der kleinere Fall“ (Rekursion) und „Wege durchs Netz“ (Graphen). Außerdem sind die Kapitel der Q2 schon drin, aber noch zu.",
-  "Kleine Korrekturen in „Wege durchs Netz“ und an der Werkstatt. Dein Stand und deine Programme bleiben, wie sie sind."
+  "Ist die Leiste mit allen Themen links zu, öffnet sie jetzt auch der Knopf „Themen“ oben links neben dem Kurstitel (oder die Taste L).",
+  "„Sortieren: Verfahren und Aufwand“ ist neu gemacht: Ihr erfindet am Kartentisch selbst ein Sortierverfahren, schreibt es als Vorschrift auf und zählt, was es kostet.",
+  "„Bubblesort“ und „Sicherung: Suchen und Sortieren“ passen jetzt zum neuen Sortieren.",
+  "Wenn im Vortrag Code vorgeführt wird, steht die Erklärung jetzt als Untertitel unter dem Code und die Ausgabe rechts daneben.",
+  "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik Q-Phase.zip",
- "sha256": "77b07da7c6346c308c9d2950f15e01791a0a25ebf5b918e2d41a23644bce5bc8",
- "groesse": 18674858
+ "sha256": "ea12fa836646d77ee1ec284b30037bf88d4b1f678ab2687dde17dda857adca15",
+ "groesse": 18682605
 }
