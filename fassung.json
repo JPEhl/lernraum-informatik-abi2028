@@ -1,15 +1,14 @@
 {
  "kurs": "iqabi28",
  "titel": "Informatik Q-Phase",
- "nr": 7,
- "datum": "2026-12-14",
+ "nr": 8,
+ "datum": "2026-12-15",
  "aenderungen": [
-  "„Sortieren“ ist kürzer: erfinden, die Vorschrift eines anderen Paars ausführen, die Namen der Verfahren. Aufgabe 3 und 4 gibt es dort nicht mehr.",
-  "Gezählt wird jetzt am Anfang von „Bubblesort“: Am Tisch „Zählen“ seht ihr, was die vier Verfahren bei mehr Karten kosten.",
-  "„Zwanzig gegen achtundzwanzig“ steht jetzt in „Bubblesort“ unter Mehr.",
+  "„Sortieren“ hat neue Aufgabennummern: 1 erfinden, 2 die fremde Vorschrift ausführen, 3 „Wie im Abitur“, unter Mehr 4, 5 und 6. Was du schon gelöst hast, bleibt gelöst.",
+  "Am Tisch „Am Platz“ liegen die Hilfstische in Safari nicht mehr über den Karten.",
   "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik Q-Phase.zip",
- "sha256": "5ac337c7c65be434f439fc7fb478c6682fa1c4d7bdab7184eeaa1b3df135e8f2",
- "groesse": 18682508
+ "sha256": "9242ea09ab09d19adb62407234bb3e523ce2b6393a1ab4d5e92ffe46d2fb8c1d",
+ "groesse": 18708662
 }
