@@ -1,14 +1,19 @@
 {
  "kurs": "iqabi28",
  "titel": "Informatik Q-Phase",
- "nr": 8,
- "datum": "2026-12-15",
+ "nr": 9,
+ "datum": "2026-12-24",
  "aenderungen": [
-  "„Sortieren“ hat neue Aufgabennummern: 1 erfinden, 2 die fremde Vorschrift ausführen, 3 „Wie im Abitur“, unter Mehr 4, 5 und 6. Was du schon gelöst hast, bleibt gelöst.",
-  "Am Tisch „Am Platz“ liegen die Hilfstische in Safari nicht mehr über den Karten.",
+  "Neu im Kopf der Seite: „Mit dem Pult verbinden“. Im Unterricht sieht deine Lehrkraft damit, wo du arbeitest, und kann dich zu einer Aufgabe schicken. Bevor du dich verbindest, steht dort, was sie sieht. Ohne deinen Klick wird nichts gesendet.",
+  "Hausaufgaben stehen als Karte auf der Kursseite, wenn deine Lehrkraft welche aufgibt. Steht im Schulportal ein Code dazu: Taste G drücken und den Code eintippen.",
+  "Die Kursseite ist übersichtlicher: Kapitel und Themen stehen als Zeilen untereinander, und du siehst, wo es für dich weitergeht.",
+  "Etwas ist unklar, falsch, oder du hast eine Idee? Mit der Nadel oben rechts (oder Taste N) markierst du jede Stelle im Lernraum. Deine Nadeln gehen mit der Abgabe mit.",
+  "Hat dein Programm ein Fenster, erscheint es direkt auf der Seite. Auch der Debugger zeigt es dort.",
+  "In den Klassendiagrammen stehen jetzt Multiplizitäten, zum Beispiel 1 oder 0..*.",
+  "Neues Aussehen: Im Zahnrad wählst du hell, dunkel oder automatisch und eine von zwölf Grundfarben.",
   "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik Q-Phase.zip",
- "sha256": "9242ea09ab09d19adb62407234bb3e523ce2b6393a1ab4d5e92ffe46d2fb8c1d",
- "groesse": 18708662
+ "sha256": "4146ee73b86a497070d382a455eefa2022fb35774f87078308848b18a727ec95",
+ "groesse": 20318366
 }
