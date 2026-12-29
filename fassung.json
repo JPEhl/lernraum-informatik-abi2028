@@ -1,19 +1,16 @@
 {
  "kurs": "iqabi28",
  "titel": "Informatik Q-Phase",
- "nr": 9,
- "datum": "2026-12-24",
+ "nr": 10,
+ "datum": "2026-12-29",
  "aenderungen": [
-  "Neu im Kopf der Seite: „Mit dem Pult verbinden“. Im Unterricht sieht deine Lehrkraft damit, wo du arbeitest, und kann dich zu einer Aufgabe schicken. Bevor du dich verbindest, steht dort, was sie sieht. Ohne deinen Klick wird nichts gesendet.",
-  "Hausaufgaben stehen als Karte auf der Kursseite, wenn deine Lehrkraft welche aufgibt. Steht im Schulportal ein Code dazu: Taste G drücken und den Code eintippen.",
-  "Die Kursseite ist übersichtlicher: Kapitel und Themen stehen als Zeilen untereinander, und du siehst, wo es für dich weitergeht.",
-  "Etwas ist unklar, falsch, oder du hast eine Idee? Mit der Nadel oben rechts (oder Taste N) markierst du jede Stelle im Lernraum. Deine Nadeln gehen mit der Abgabe mit.",
-  "Hat dein Programm ein Fenster, erscheint es direkt auf der Seite. Auch der Debugger zeigt es dort.",
-  "In den Klassendiagrammen stehen jetzt Multiplizitäten, zum Beispiel 1 oder 0..*.",
-  "Neues Aussehen: Im Zahnrad wählst du hell, dunkel oder automatisch und eine von zwölf Grundfarben.",
+  "In der Übung steht jetzt immer nur eine Aufgabe. Unten siehst du die Stufen von „Grundlagen“ bis „Knobeln“ und kommst mit einem Klick zu jeder anderen Aufgabe.",
+  "Es gibt nur noch einen Knopf „Prüfen“. Danach steht dort „Klappt“ oder der eine Satz, der dir weiterhilft.",
+  "Neues Aussehen mit gut lesbarer Schrift und ruhigeren Seiten.",
+  "Öffnest du ein Programm im Vortrag noch einmal, beginnt es wieder vorn.",
   "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik Q-Phase.zip",
- "sha256": "4146ee73b86a497070d382a455eefa2022fb35774f87078308848b18a727ec95",
- "groesse": 20318366
+ "sha256": "f3f71aed7cb377035f3417e9d56dc08258cad0d6ef378e8dbdd0ca2a8b953112",
+ "groesse": 20539551
 }
