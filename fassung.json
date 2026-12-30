@@ -1,16 +1,18 @@
 {
  "kurs": "iqabi28",
  "titel": "Informatik Q-Phase",
- "nr": 10,
- "datum": "2026-12-29",
+ "nr": 11,
+ "datum": "2026-12-30",
  "aenderungen": [
-  "In der Übung steht jetzt immer nur eine Aufgabe. Unten siehst du die Stufen von „Grundlagen“ bis „Knobeln“ und kommst mit einem Klick zu jeder anderen Aufgabe.",
-  "Es gibt nur noch einen Knopf „Prüfen“. Danach steht dort „Klappt“ oder der eine Satz, der dir weiterhilft.",
-  "Neues Aussehen mit gut lesbarer Schrift und ruhigeren Seiten.",
-  "Öffnest du ein Programm im Vortrag noch einmal, beginnt es wieder vorn.",
+  "„Weiter“ auf der Startseite führt dich genau zu der Aufgabe, bei der du aufgehört hast.",
+  "Du siehst alle Themen bis zum Stand der Klasse und eines mehr. Hast du gefehlt, tippst du den Code aus dem Schulportal ein, dann ist alles da.",
+  "Abgeben geht in drei Schritten: Datei speichern, im Schulportal hochladen, nachsehen, ob sie dort liegt.",
+  "Fragen aus dem Unterricht beantwortest du am eigenen Rechner. Vorn ist nie zu sehen, wer was geantwortet hat.",
+  "Läuft vorn etwas, steht bei dir „Schau nach vorn“. Mit „Weiterarbeiten“ kommst du zurück, es geht nichts verloren.",
+  "Hast du alle Tipps einer Aufgabe geöffnet und hängst noch, klickst du im Unterricht auf „Bitte komm“. Dein Name steht dann nur am Pult.",
   "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik Q-Phase.zip",
- "sha256": "f3f71aed7cb377035f3417e9d56dc08258cad0d6ef378e8dbdd0ca2a8b953112",
- "groesse": 20539551
+ "sha256": "36e817e5be7a277e58626ab1b33ad719d6b3bf6e3beaf77865696ce10fe02cea",
+ "groesse": 20670046
 }
