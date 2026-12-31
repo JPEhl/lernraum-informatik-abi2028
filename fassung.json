@@ -1,18 +1,18 @@
 {
  "kurs": "iqabi28",
  "titel": "Informatik Q-Phase",
- "nr": 11,
- "datum": "2026-12-30",
+ "nr": 12,
+ "datum": "2026-12-31",
  "aenderungen": [
-  "„Weiter“ auf der Startseite führt dich genau zu der Aufgabe, bei der du aufgehört hast.",
-  "Du siehst alle Themen bis zum Stand der Klasse und eines mehr. Hast du gefehlt, tippst du den Code aus dem Schulportal ein, dann ist alles da.",
-  "Abgeben geht in drei Schritten: Datei speichern, im Schulportal hochladen, nachsehen, ob sie dort liegt.",
-  "Fragen aus dem Unterricht beantwortest du am eigenen Rechner. Vorn ist nie zu sehen, wer was geantwortet hat.",
-  "Läuft vorn etwas, steht bei dir „Schau nach vorn“. Mit „Weiterarbeiten“ kommst du zurück, es geht nichts verloren.",
-  "Hast du alle Tipps einer Aufgabe geöffnet und hängst noch, klickst du im Unterricht auf „Bitte komm“. Dein Name steht dann nur am Pult.",
+  "Ein Thema hat drei Reiter: Verstehen, Üben, Nachschlagen.",
+  "Unter „Verstehen“ liest du einen Abschnitt nach dem anderen. Darüber stehen die Folien der Stunde als kleine Bilder.",
+  "Hängst du bei einer Aufgabe, steht an der Hilfe, welcher Abschnitt dazu passt. Danach geht es zurück zur Aufgabe, und was du getippt hast, ist noch da.",
+  "Unter „Nachschlagen“ findest du Befehle auch mit deutschen Wörtern, zum Beispiel „zählen“.",
+  "Markierst du einen Satz in der Erklärung, kannst du dir eine Notiz dazu schreiben. Sie bleibt bei dir, außer du kreuzt „An die Lehrkraft“ an.",
+  "Hast du gefehlt, führt dich der Code aus dem Schulportal zu „Das war dran“: ansehen, üben, Hausaufgabe.",
   "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik Q-Phase.zip",
- "sha256": "36e817e5be7a277e58626ab1b33ad719d6b3bf6e3beaf77865696ce10fe02cea",
- "groesse": 20670046
+ "sha256": "4f099a2537b3cdd5737dbea95974aeb1d024f3c13e21c52965e4ebce2a7f40e5",
+ "groesse": 24834450
 }
