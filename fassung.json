@@ -1,18 +1,15 @@
 {
  "kurs": "iqabi28",
  "titel": "Informatik Q-Phase",
- "nr": 12,
+ "nr": 13,
  "datum": "2026-12-31",
  "aenderungen": [
-  "Ein Thema hat drei Reiter: Verstehen, Üben, Nachschlagen.",
-  "Unter „Verstehen“ liest du einen Abschnitt nach dem anderen. Darüber stehen die Folien der Stunde als kleine Bilder.",
-  "Hängst du bei einer Aufgabe, steht an der Hilfe, welcher Abschnitt dazu passt. Danach geht es zurück zur Aufgabe, und was du getippt hast, ist noch da.",
-  "Unter „Nachschlagen“ findest du Befehle auch mit deutschen Wörtern, zum Beispiel „zählen“.",
-  "Markierst du einen Satz in der Erklärung, kannst du dir eine Notiz dazu schreiben. Sie bleibt bei dir, außer du kreuzt „An die Lehrkraft“ an.",
-  "Hast du gefehlt, führt dich der Code aus dem Schulportal zu „Das war dran“: ansehen, üben, Hausaufgabe.",
+  "Am Struktogramm zeigen Striche, wie oft der Kopf einer Schleife geprüft wurde und wie oft ihr Rumpf gelaufen ist.",
+  "Bei zwei Schleifen ineinander steht der Zähler an der Schleife, die er zählt.",
+  "Bist du in der Stunde mit dem Pult verbunden, kommt dort genau die Datei der Aufgabe an, an der du sitzt, auch wenn ein Thema mehrere hat.",
   "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik Q-Phase.zip",
- "sha256": "4f099a2537b3cdd5737dbea95974aeb1d024f3c13e21c52965e4ebce2a7f40e5",
- "groesse": 24834450
+ "sha256": "6cf30279be09af332430bcfea956719c9bb229f0cdca1a8a4d1f11e20224ba7c",
+ "groesse": 24873587
 }
