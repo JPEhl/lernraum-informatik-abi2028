@@ -1,15 +1,17 @@
 {
  "kurs": "iqabi28",
  "titel": "Informatik Q-Phase",
- "nr": 13,
- "datum": "2026-12-31",
+ "nr": 14,
+ "datum": "2027-01-02",
  "aenderungen": [
-  "Am Struktogramm zeigen Striche, wie oft der Kopf einer Schleife geprüft wurde und wie oft ihr Rumpf gelaufen ist.",
-  "Bei zwei Schleifen ineinander steht der Zähler an der Schleife, die er zählt.",
-  "Bist du in der Stunde mit dem Pult verbunden, kommt dort genau die Datei der Aufgabe an, an der du sitzt, auch wenn ein Thema mehrere hat.",
+  "Die Themen zu JOIN, zu drei Tabellen und zu GROUP BY beginnen mit einer neuen Aufgabe 1. Dafür ist dort je eine andere Aufgabe freiwillig.",
+  "In den Übungen zu SELECT und JOIN wählst du zwischen einem kurzen Auszug der Tabellen und allen Zeilen.",
+  "Hat dein Ergebnis zwei Spalten mit demselben Namen, erkennt „Prüfen“ die richtige Antwort an.",
+  "Bist du in der Stunde mit dem Pult verbunden, kommen dort auch deine Abfragen an. Vorn stehen sie ohne Namen.",
+  "Rechnet ein Programm ohne Ende, hört es von selbst auf, wenn du die Seite verlässt.",
   "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik Q-Phase.zip",
- "sha256": "6cf30279be09af332430bcfea956719c9bb229f0cdca1a8a4d1f11e20224ba7c",
- "groesse": 24873587
+ "sha256": "916deea46f1ddf55a96c51450dc002aadd55fe95c37fb22bee10a4a1a0c404d1",
+ "groesse": 24783492
 }
